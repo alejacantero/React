@@ -2,6 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const base = '/React/'
+
 export default defineConfig({
   plugins: [
     react(),
@@ -12,47 +14,26 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg}']
       },
 
-      includeAssets: ['favicon.svg', 'icons.svg'],
+      includeAssets: ['favicon.svg'],
 
       manifest: {
         name: 'Mi primera PWA',
         short_name: 'MyAppPWA',
         description: 'La más superfantástica PWA del mundo',
-        scope: '/React/',
-        start_url: '/React/',
+        scope: base,
+        start_url: base,
         display: 'standalone',
         theme_color: '#000000',
-
-        screenshots: [
-          {
-            src: '/React/screenshots.png',
-            sizes: '720x444',
-            type: 'image/png',
-            form_factor: 'narrow'
-          },
-          {
-            src: '/React/otrascreenshot.png',
-            sizes: '720x440',
-            type: 'image/png',
-            form_factor: 'wide'
-          }
-        ],
-
         icons: [
           {
-            src: '/React/favicon.png',
-            sizes: '192x192',
-            type: 'image/png'
-          },
-          {
-            src: '/React/otra.png',
-            sizes: '512x512',
-            type: 'image/png'
+            src: `${base}favicon.svg`,
+            sizes: 'any',
+            type: 'image/svg+xml'
           }
         ]
       }
     })
   ],
 
-  base: '/React/'
+  base
 })
