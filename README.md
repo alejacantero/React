@@ -6,6 +6,10 @@ REAT MUEBLES es una aplicación web desarrollada con React, enfocada en la prese
 
 El proyecto utiliza imágenes para representar los productos y consume una API externa para mostrar información dinámica.
 
+## Enlace del proyecto
+
+alejacantero.github.io/React/
+
 ## Tecnologías utilizadas
 
 - **React:** biblioteca de JavaScript utilizada para construir la interfaz de usuario mediante componentes.
