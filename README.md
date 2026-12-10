@@ -8,7 +8,15 @@ El proyecto utiliza imágenes para representar los productos y consume una API e
 
 ## Enlace del proyecto
 
-alejacantero.github.io/React/
+[https://alejacantero.github.io/React/](https://alejacantero.github.io/React/)
+
+## Publicación
+
+GitHub Pages debe estar configurado para publicar desde **GitHub Actions**:
+en el repositorio, abre **Settings > Pages > Build and deployment > Source**
+y selecciona **GitHub Actions**. El workflow compila la aplicación y publica
+la carpeta `dist`. Si Pages sigue publicando desde la rama, servirá el código
+fuente sin compilar y el sitio no cargará correctamente.
 
 ## Tecnologías utilizadas
 

@@ -108,7 +108,7 @@ export const Header = () => {
           fetchPriority="high"
           decoding="async"
           style={{
-            height: '550px',
+            height: 'clamp(280px, 55vw, 550px)',
             objectFit: 'cover'
           }}
         />
